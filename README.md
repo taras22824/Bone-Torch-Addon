@@ -18,5 +18,6 @@
 * **Trials Backport** *(Required)*
 
 ### 🙏 Credits:
+* BoneTorchAddon — A compatibility add-on for backport mods by ExiledRadio.
 * Created by **taras22824**.
 * Inspired by **[SBM Bone Torch](https://curseforge.com/minecraft/mc-mods/sbm-bone-torch)** by **BuiltBroken**.
