@@ -1,6 +1,6 @@
 # Bone Torch Addon (1.12.2)
 
-> **Note:** Inspired by **[[SBM] Bone Torch](https://curseforge.com|/minecraft/mc-mods/sbm-bone-torch)** by **BuiltBroken**.  
+> **Note:** Inspired by **[[SBM] Bone Torch](https://curseforge.com/minecraft/mc-mods/sbm-bone-torch)** by **BuiltBroken**.  
 > **Difference from original:** Built specifically as a compatibility and content addon for **Minecraft 1.12.2 (Forge)** that integrates **Realistic Torches**, **Nether Backport**, and **Trials Backport**.
 
 **Bone Torch Addon** bridges the gap between realistic lighting and modern Minecraft backports in **1.12.2**! Craft torches using bones when wood is scarce, and enjoy full integration with soul and copper torch variants alongside realistic torch mechanics.
@@ -19,4 +19,4 @@
 
 ### 🙏 Credits:
 * Created by **taras22824**.
-* Inspired by **[SBM Bone Torch](https://curseforge.com|/minecraft/mc-mods/sbm-bone-torch)** by **BuiltBroken**.
+* Inspired by **[SBM Bone Torch](https://curseforge.com/minecraft/mc-mods/sbm-bone-torch)** by **BuiltBroken**.
